@@ -1,2 +1,11 @@
-# ai-read-test-20261226
-Temporary test: can other AIs read a public file by URL?
+# AI相談 一時保管庫
+
+ChatGPT・ClaudeへURLで下書きを渡すための一時置き場です。
+
+## ルール
+- 置くのはnote下書きと相談用の文章だけ。個人情報・会社・顧客・家族・日記は置かない
+- Geminiへは全文を渡す。ChatGPT・Claudeへはraw URLと役割指示を渡す
+- 修正版は同じファイルを更新し、差分確認に使う
+- note公開後はファイルを削除する
+- 月1回ほどリポジトリごと作り直して履歴を消す
+- 機微な回はURL化せず全文貼り付けに戻す
